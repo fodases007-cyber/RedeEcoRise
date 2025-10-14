@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Favicon da Página -->
+  <link rel="icon" type="image/png" href="imgs/EcoRiseAlt.ico"/> 
+  <title>EcoRise</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS personalizado -->
+  <link rel="stylesheet" href="estilo/styles.css">
+</head>
+<body>
+
+  <!-- ====== CABEÇALHO ====== -->
+  <header class="header-custom text-white py-3" >
+    <div class="container">
+
+      <!-- Menu de navegação -->
+      <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container-fluid">
+          
+          <!-- LOGO à esquerda -->
+          <a class="navbar-brand" href="#">
+            <img src="imgs/EcoRiseLogo-removebg-preview (1)_resized.png" alt="Logo EcoRise" height="50" class="d-inline-block align-text-top">
+          </a>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav">
+              <li class="nav-item"><a class="nav-link" href="#sobre-nos">Sobre nós</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contato">Contatos</a></li>
+              <li class="nav-item"><a class="nav-link" href="#sua-cidade">Sua Cidade</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ====== CARROSSEL ====== -->
+  <section id="carrossel" class="mt-5">
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner" style="height: 10cm;">
+        <div class="carousel-item active">
+          <img src="imgs/img1.jpeg" class="d-block w-100 h-100 object-fit-cover" alt="Imagem 1">
+        </div>
+        <div class="carousel-item">
+          <img src="imgs/img2.jpeg" class="d-block w-100 h-100 object-fit-cover" alt="Imagem 2">
+        </div>
+        <div class="carousel-item">
+          <img src="img3.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Imagem 3">
+        </div>
+        <div class="carousel-item">
+          <img src="img4.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Imagem 4">
+        </div>
+        <div class="carousel-item">
+          <img src="img5.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Imagem 5">
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ====== SOBRE NÓS ====== -->
+  <section id="sobre-nos" class="bg-sobre py-5">
+    <h2 class="mb-4 text-center" style="color: #1B5E20;">Sobre Nós</h2>
+    <div class="d-flex flex-wrap justify-content-center gap-4 text-dark">
+      <p class="texto-sobre">
+       A Sustentabilidade Empresarial define a capacidade de uma organização operar de
+forma econômica, social e ambientalmente equilibrada. O objetivo central é garantir o
+bem-estar das gerações atuais sem comprometer as futuras. 
+<br> <a href="https://www.redecidada.org.br/" target="_blank" class="text-success">Rede Cidadã </a> assume um compromisso explícito com um futuro mais verde e responsável. Acreditamos que o sucesso empresarial moderno deve caminhar de mãos dadas com a preservação ambiental e a geração de impacto social positivo.
+      </p>
+      <p class="texto-sobre">
+        O desafio da sustentabilidade é manter a competitividade e o lucro. Para isso, criamos a <strong class="text-success">Plataforma de Economia Circular Empresarial</strong>, denominada <strong class="text-success">EcoRise</strong>. É uma
+plataforma digital que atua como um “<em>marketplace</em> (mercado) sustentável”. Seu
+objetivo é conectar empresas de diferentes setores para a troca, venda ou aluguel de resíduos, materiais reaproveitáveis e excedentes de produção. Este modelo fomenta o compromisso coletivo necessário para o avanço da sustentabilidade.
+    </div>
+  </section>
+
+  <!-- ====== SUA CIDADE ====== -->
+  <section id="sua-cidade" class="container my-5 cidade-section">
+    <div class="cidade-form-wrapper text-center">
+    <h2 class="text-center mb-4 text-custom">De qual cidade você é?</h2>
+    <form action="index.html" method="get" class="text-center" id="CityForm">
+      <div class="mb-3">
+        <select name="cidade" id="cidade" class="form-select w-auto mx-auto" required>
+          <option value="" disabled selected>Selecione sua cidade...</option>
+          <option value="BeloHorizonte/BeloHorizonte.html">Belo Horizonte</option>
+          <option value="imgs/erro.html">Contagem</option>
+          <option value="erro.html">Ribeirão das Neves</option>
+          <option value="erro.html">Betim</option>
+          <option value="outra">Outra</option>
+        </select>
+      </div>
+      <button type="submit" class="btn button-custom">Confirmar</button>
+    </form>
+  </div>
+  </section>
+
+
+  <!-- ====== CONTATO / RODAPÉ ====== -->
+  <footer id="contato" class="footer-custom text-white text-center py-4">
+    <div class="container">
+      <p style="font-size: large;"><strong>Nos siga nas redes sociais:</strong></p>
+      <p>
+        <a href="#" target="_blank" class="text-white me-3"><i class="bi bi-facebook"></i> Facebook</a>
+        <a href="https://www.instagram.com/ecoriserc?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="text-white"><i class="bi bi-instagram"></i> Instagram</a>
+      </p>
+      <p>&copy; 2025 EcoRise</p>
+      <a href="#topo" class="text-white text-decoration-none">Voltar para o início</a>
+    </div>
+  </footer>
+
+
+  <!-- SCRIPT FORMULÁRIO-->
+   <script>
+  document.getElementById('CityForm').addEventListener('submit', function (e) {
+    e.preventDefault(); // Impede envio padrão
+    const select = document.getElementById('cidade');
+    const cidadeSelecionada = select.value;
+
+    if (cidadeSelecionada) {
+      // Redireciona para a página da cidade
+      window.location.href = cidadeSelecionada;
+    } else {
+      alert('Por favor, selecione uma cidade.');
+    }
+  });
+</script>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JS personalizado -->
+  <script src="javascrt/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+/* Estilos personalizados (você pode alterar cores e fontes aqui) */
+
+/* Tamanho e posição da logo */
+.logo {
+  width: 3cm;
+  height: auto;
+}
+
+/* Parágrafos da seção "Sobre Nós" */
+.texto-sobre {
+  max-width: 15cm;
+  text-align: justify;
+}
+
+/* Ajuste de margem geral */
+section {
+  scroll-margin-top: 100px;
+}
+
+/* Links do rodapé */
+footer a:hover {
+  text-decoration: underline;
+}
+
+body{
+    background-color: lightblue;
+}
+
+/* Mantém a navbar com altura fixa */
+.navbar {
+  height: 60px;             /* altura fixa da navbar */
+  min-height: 60px;
+  padding: 0 1rem;          /* mantém o espaçamento horizontal */
+  display: flex;
+  align-items: center;       /* centraliza verticalmente */
+}
+
+/* Ajusta a logo para caber dentro da navbar */
+.navbar-brand img {
+  max-height: 80%;          /* a imagem nunca ultrapassa a altura da navbar */
+  height: auto;
+  width: 300px;
+}
+
+/* Menu maior */
+.navbar-nav .nav-link {
+  font-size: 1.1rem;          /* aumenta tamanho da fonte */
+  padding: 0.5rem 1rem;       /* mais espaçamento entre links */
+
+}
+
+.footer-custom {
+  background-color: blue;  /* cor personalizada */
+  color: white;               /* garante que o texto seja branco */
+}
+
+.header-custom {
+  background-color: blue;  /* cor personalizada */
+  color: white;               /* garante que o texto seja branco */
+}
